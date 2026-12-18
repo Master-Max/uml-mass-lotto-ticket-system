@@ -20,3 +20,5 @@ After updating the schema.prisma file, we sync those changes with
 
 Additional prisma tool (essentially a SQL workbench)
   > yarn prisma studio
+
+Test
